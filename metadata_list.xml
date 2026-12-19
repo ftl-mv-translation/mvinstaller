@@ -1666,13 +1666,13 @@ Remerciements particuliers à marcusian pour son aide et ses conseils.
 	<GenGibsTRC_FR>
 		<id>GenGibsTRC_FR</id>
 		<metadata>
-			<title> Gibs ajoutés pour The Renegade Collection 2.6 </title>
+			<title> Débrits ajoutés pour The Renegade Collection 2.6 </title>
 			<threadUrl><![CDATA[ https://ftlmultiverse.boards.net/thread/39/generated-gibs ]]></threadUrl>
 			<author> Epirasque (développeur), Dalvest (artiste)</author>
 			<version> 1.4.2 </version>
 			<description>
 
-Ajoute des Gibs (morceaux de débris affichés lorsque les vaisseaux sont détruits) pour l'addon The Renegade Collection 2.6.
+Ajoute des débris, lorsque les vaisseaux sont détruits, pour l'addon The Renegade Collection 2.6.
 
 Cet addon doit être patché après l'instalaltion de l'Addon The Renegade Collection et ne doit être utilisé qu’avec la version 2.6.
 
@@ -1684,17 +1684,17 @@ Remerciements particuliers à marcusian pour son aide et ses conseils.
 	<GenGibsFR_FR>
 		<id>GenGibsFR_FR</id>
 		<metadata>
-			<title> Gibs ajoutés pour Forgotten Races  </title>
+			<title> Débrits ajoutés pour Forgotten Races  </title>
 			<threadUrl><![CDATA[https://ftlmultiverse.boards.net/thread/12/forgotten-races]]></threadUrl>
 			<author>Gabriel Cooper</author>
 			<version> 1.5.1 </version>
 			<description>
  
-Ajoute des Gibs (morceaux de débris affichés lorsque les vaisseaux sont détruits) pour l'addon Forgotten Races
+Ajoute des débris, lorsque les vaisseaux sont détruits, pour l'addon Forgotten Races
 
 Cet addon doit être patché après l'instalaltion de l'Addon Forgotten Races
 
-Les Gibs ont été générés avec l’outil G.L.A.I.V.E. créé par Epirasque.
+Les débrits ont été générés avec l’outil G.L.A.I.V.E. créé par Epirasque.
 
 Compatible avec Multiverse 5.4.X
 
@@ -1704,17 +1704,17 @@ Compatible avec Multiverse 5.4.X
 	<GenGibsDD_FR>
 		<id>GenGibsDD_FR</id>
 		<metadata>
-			<title> Gibs ajoutés pour Darkest Desire 4.0.2 </title>
+			<title> Débrits ajoutés pour Darkest Desire 4.0.2 </title>
 			<threadUrl><![CDATA[ https://ftlmultiverse.boards.net/thread/169/mini-addons-aleev ]]></threadUrl>
 			<author> Aleev </author>
 			<version> 1.1.0 </version>
 			<description>
 
-Ajoute des Gibs (morceaux de débris affichés lorsque les vaisseaux sont détruits) pour Darkest Desire par Naimeron.
+Ajoute des débris, lorsque les vaisseaux sont détruits, pour Darkest Desire par Naimeron.
 
 Cet addon doit être patché après l'instalation de l'addon Darkest Desire
 
-Les Gibs ont été générés avec l’outil G.L.A.I.V.E. créé par Epirasque.
+Les débrits ont été générés avec l’outil G.L.A.I.V.E. créé par Epirasque.
 
 </description>
 		</metadata>
